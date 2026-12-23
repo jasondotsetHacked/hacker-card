@@ -1,0 +1,27 @@
+{
+  "name": "hacker-card",
+  "version": "1.0.0",
+  "description": "A tiny terminal Hacker Card for @sethacked, built for the setHacked Tutorial Jam.",
+  "bin": {
+    "hacker-card": "./bin/hacker-card.js"
+  },
+  "scripts": {
+    "start": "node ./bin/hacker-card.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasondotsetHacked/hacker-card.git"
+  },
+  "homepage": "https://sethacked.com",
+  "keywords": [
+    "cli",
+    "hacker-card",
+    "sethacked",
+    "tutorial-jam",
+    "terminal"
+  ]
+}
